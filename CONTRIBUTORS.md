@@ -6,4 +6,4 @@ Add your name and role below via a **Pull Request** from your own feature branch
 | :--- | :--- | :--- |
 | God'sfavour Braimah | DevOps Lead | `main` |
 | favour | DevOps Lead | `feature/favour` |
-
+| Peter | DevOps Engineer | `feature/peter`|
